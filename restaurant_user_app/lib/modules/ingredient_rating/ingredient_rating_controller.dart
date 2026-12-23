@@ -107,7 +107,6 @@ class IngredientRatingController extends GetxController {
         'failed_submission'.tr,
         colorText: Colors.white,
         backgroundColor: Colors.red,
-        snackPosition: SnackPosition.BOTTOM,
         duration: const Duration(seconds: 2),
       );
     }

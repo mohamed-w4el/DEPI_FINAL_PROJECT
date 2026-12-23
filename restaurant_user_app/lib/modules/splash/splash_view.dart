@@ -118,6 +118,13 @@ class SplashView extends GetView<SplashController> {
                                 child: TextField(
                                   controller: controller.phoneController,
                                   keyboardType: TextInputType.phone,
+                                  textDirection:
+                                      Get.locale?.languageCode == 'en'
+                                      ? TextDirection.ltr
+                                      : TextDirection.rtl,
+                                  textAlign: Get.locale?.languageCode == 'en'
+                                      ? TextAlign.left
+                                      : TextAlign.right,
                                   decoration: InputDecoration(
                                     hintText: 'phone_hint'.tr,
                                     border: InputBorder.none,

@@ -27,8 +27,9 @@ class AdminService {
           .select(
             'rev_id, meal_id, dish_rate, service_rate, overall_experience_rate, comment, recommend_us, created_at',
           )
+          .neq('comment', 'null')
           .order('created_at', ascending: false);
-      // print('json reviews: ${json.encode(response)}');
+      print('json reviews: ${json.encode(response)}');
 
       final reviews = reviewsFromJson(json.encode(response));
 
